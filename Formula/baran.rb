@@ -2,8 +2,8 @@ class Baran < Formula
   desc "Host-side companion of the Baran terminal: QR pairing and push"
   homepage "https://github.com/belokonandreyka/baran-host"
   url "https://github.com/belokonandreyka/baran-host.git",
-      tag:      "v0.3.25",
-      revision: "d05f976a646bb72896c659b2d60b84ed96d0d78b"
+      tag:      "v0.3.26",
+      revision: "5db5f97c520a4b1e2b4f01a91c3b85253b850d9f"
   license "MIT"
   head "https://github.com/belokonandreyka/baran-host.git", branch: "main"
 
