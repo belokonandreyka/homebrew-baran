@@ -1,6 +1,6 @@
 cask "baran-bar" do
-  version "0.1.0"
-  sha256 "7e224a7cf4dc265f30b184219740b00cf09604cf598e96e1450d262295cc55da"
+  version "0.1.1"
+  sha256 "aed68d83e8c8aaa226b9377a7202542eacbe15f1306b4fdede1667e267f63f80"
 
   url "https://github.com/belokonandreyka/baran-host/releases/download/baran-bar-v#{version}/BaranBar-#{version}.zip"
   name "Baran Bar"
