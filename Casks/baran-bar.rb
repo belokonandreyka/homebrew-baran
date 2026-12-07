@@ -8,7 +8,7 @@ cask "baran-bar" do
   homepage "https://github.com/belokonandreyka/baran-host"
 
   depends_on formula: "belokonandreyka/baran/baran"
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "BaranBar.app"
 
